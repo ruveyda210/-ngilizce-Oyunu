@@ -72,4 +72,28 @@ python main.py
 
 ## Puanlama Sistemi
 
-- Doğru cevap: 10
+- Doğru cevap: 10 puan.
+- Yanlış cevap: 0 puan ve 1 hata.
+- 3 hata: Oyun sona erer.
+- 10 tur: Oyun tamamlanır.
+
+## Önemli Notlar
+
+- Ses kaydı yapabilmek için mikrofon izni gereklidir.
+- Konuşma tanıma ve çeviri özellikleri internet bağlantısı gerektirir.
+- Kelimelerin doğru tanınması için net konuşulması önerilir.
+- Ses kayıtları `ses.wav` dosyasına kaydedilir.
+
+## Gelecekte Eklenebilecek Özellikler
+
+- Günlük kelime yarışmaları.
+- Liderlik tablosu.
+- Kullanıcıya özel puan kaydı.
+- Daha fazla kelime ve zorluk seviyesi.
+- Telaffuz için geri bildirim sistemi.
+
+## Sonuç
+
+Lingo Voice Challenge, İngilizce öğrenmeyi daha eğlenceli ve etkileşimli hâle getirmek için geliştirilmiş bir sesli kelime oyunudur.
+
+**Learn English, Speak with Confidence!**
